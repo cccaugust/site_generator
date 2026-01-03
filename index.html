@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Web Portal | Sites</title>
+    <meta
+      name="description"
+      content="GitHub Pages で公開するサイト集のポータル。各サブディレクトリの架空サイトへ遷移できます。"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="assets/css/portal.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">本文へスキップ</a>
+
+    <header class="top">
+      <div class="container top__inner">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="18" height="18" focusable="false">
+              <path
+                d="M32 3 58 16v32L32 61 6 48V16L32 3Zm0 7.2L13 19.6v24.8L32 53.8l19-9.4V19.6L32 10.2Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          <span class="brand__name">Web Portal</span>
+        </div>
+
+        <nav class="nav" aria-label="ポータル">
+          <a class="nav__link" href="#sites">Sites</a>
+          <a class="nav__link" href="#about">About</a>
+          <button class="nav__btn" id="theme" type="button" aria-label="テーマ切替">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 18a6 6 0 0 0 4.76-9.64A7.6 7.6 0 0 1 7.6 16.76 5.97 5.97 0 0 0 12 18Zm0 2a8 8 0 0 1-7.9-9.3c.1-.54.62-.86 1.14-.7a9.6 9.6 0 0 0 11.76-11.76c-.16-.52.16-1.04.7-1.14A8 8 0 0 1 12 20Z"
+              />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">GitHub Pages / Static</p>
+            <h1 class="hero__title">
+              架空ブランドの<br />
+              “プロ品質”Webサイト集
+            </h1>
+            <p class="hero__lead">
+              ルートはポータル、各サイトは <code>sites/&lt;slug&gt;/</code> 配下に追加していきます。
+              写真・アイコン・余白設計まで「本物っぽさ」を優先して作っています。
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#sites">サイトを見る</a>
+              <a class="btn btn--ghost" href="README.md">運用ルール</a>
+            </div>
+          </div>
+
+          <div class="hero__card" aria-hidden="true">
+            <div class="hero__cardInner">
+              <div class="metric">
+                <div class="metric__k">Design</div>
+                <div class="metric__v">Grid / Type</div>
+              </div>
+              <div class="metric">
+                <div class="metric__k">Assets</div>
+                <div class="metric__v">Photo / SVG</div>
+              </div>
+              <div class="metric">
+                <div class="metric__k">Perf</div>
+                <div class="metric__v">Lightweight</div>
+              </div>
+              <div class="hero__glow"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sites">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Sites</h2>
+            <p class="section__desc">サブディレクトリ配下の個別サイト一覧。</p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <a class="card__link" href="sites/atelier-nova/">
+                <div class="card__media">
+                  <img
+                    src="https://images.unsplash.com/photo-1526481280695-3c687fd5432c?auto=format&fit=crop&w=1200&q=70"
+                    alt="デスク上のデザイン作業（参考写真）"
+                    loading="lazy"
+                    width="1200"
+                    height="800"
+                  />
+                </div>
+                <div class="card__body">
+                  <div class="card__top">
+                    <div class="tag">Studio</div>
+                    <div class="tag tag--muted">Brand / Web</div>
+                  </div>
+                  <h3 class="card__title">Atelier Nova</h3>
+                  <p class="card__desc">
+                    架空のブランド&Web制作スタジオ。余白とタイポ、写真のトーンで「本物感」を作る1ページサイト。
+                  </p>
+                  <div class="card__meta">
+                    <span class="meta">/sites/atelier-nova/</span>
+                    <span class="meta meta--arrow" aria-hidden="true">→</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--subtle" id="about">
+        <div class="container">
+          <div class="about">
+            <div>
+              <h2 class="section__title">About</h2>
+              <p class="section__desc">
+                このポータルは、GitHub Pages での公開を前提にした静的サイト集です。必要に応じて Node.js（Vite/Astro 等）
+                も使えますが、最終成果物は必ず静的に出力します。
+              </p>
+            </div>
+            <div class="about__panel">
+              <div class="about__row">
+                <span class="about__k">Root</span>
+                <span class="about__v">Portal</span>
+              </div>
+              <div class="about__row">
+                <span class="about__k">Sites</span>
+                <span class="about__v">/sites/&lt;slug&gt;/</span>
+              </div>
+              <div class="about__row">
+                <span class="about__k">Rules</span>
+                <span class="about__v">.cursorrules</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© <span id="y"></span> Web Portal</p>
+        <a class="footer__link" href="assets/CREDITS.md">CREDITS</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/portal.js" defer></script>
+  </body>
+</html>
+

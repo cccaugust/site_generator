@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Atelier Nova | Brand & Web Studio</title>
+    <meta
+      name="description"
+      content="Atelier Nova は架空のブランド&Web制作スタジオ。余白とタイポ、写真のトーンで「本物感」をつくる。"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="assets/css/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">本文へスキップ</a>
+
+    <header class="header" data-elevate>
+      <div class="container header__inner">
+        <a class="logo" href="./" aria-label="Atelier Nova">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="20" height="20" focusable="false">
+              <path
+                d="M32 6c10.9 0 20 7.9 21.7 18.3-4-4.3-10.8-7.1-18.5-6.2-8.7 1-15.6 7.2-17.2 15.4-1.7 8.6 2.9 16.6 10.4 20.1C16.2 51.1 7 41.2 7 29.2 7 16.5 18 6 32 6Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          <span class="logo__type">
+            <span class="logo__name">Atelier Nova</span>
+            <span class="logo__sub">Brand & Web Studio</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="ページ内リンク">
+          <a class="nav__link" href="#services">サービス</a>
+          <a class="nav__link" href="#work">実績</a>
+          <a class="nav__link" href="#process">進め方</a>
+          <a class="nav__link" href="#pricing">料金</a>
+          <a class="nav__link" href="#contact">相談する</a>
+          <button class="nav__btn" id="theme" type="button" aria-label="テーマ切替">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 18a6 6 0 0 0 4.76-9.64A7.6 7.6 0 0 1 7.6 16.76 5.97 5.97 0 0 0 12 18Zm0 2a8 8 0 0 1-7.9-9.3c.1-.54.62-.86 1.14-.7a9.6 9.6 0 0 0 11.76-11.76c-.16-.52.16-1.04.7-1.14A8 8 0 0 1 12 20Z"
+              />
+            </svg>
+          </button>
+          <button
+            class="nav__btn nav__btn--menu"
+            id="menu"
+            type="button"
+            aria-label="メニュー"
+            aria-expanded="false"
+            aria-controls="drawer"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path fill="currentColor" d="M4 7h16v2H4V7Zm0 8h16v2H4v-2Zm0-4h16v2H4v-2Z" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="drawer" id="drawer" hidden>
+      <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="メニュー">
+        <div class="drawer__top">
+          <span class="drawer__title">Menu</span>
+          <button class="drawer__close" id="close" type="button" aria-label="閉じる">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3 1.4 1.4Z"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="drawer__links">
+          <a class="drawer__link" href="#services">サービス</a>
+          <a class="drawer__link" href="#work">実績</a>
+          <a class="drawer__link" href="#process">進め方</a>
+          <a class="drawer__link" href="#pricing">料金</a>
+          <a class="drawer__link" href="#contact">相談する</a>
+          <a class="drawer__link" href="../../">ポータルへ戻る</a>
+        </div>
+      </div>
+      <button class="drawer__backdrop" id="backdrop" type="button" aria-label="閉じる"></button>
+    </div>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__inner">
+          <div class="hero__copy">
+            <p class="pill">
+              <span class="pill__dot" aria-hidden="true"></span>
+              相談から公開まで、最短 3 週間
+            </p>
+            <h1 class="hero__title">
+              伝わる美しさを、<br />
+              仕組みに落とす。
+            </h1>
+            <p class="hero__lead">
+              Atelier Nova は架空のブランド&Web制作スタジオ。情報設計・タイポグラフィ・写真のトーンを揃え、
+              “なんか良い” を再現性のあるデザインに変換します。
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#contact">無料で相談</a>
+              <a class="btn btn--ghost" href="#work">制作例を見る</a>
+            </div>
+            <div class="trust">
+              <div class="trust__item">
+                <span class="trust__k">制作</span><span class="trust__v">Brand / Web / LP</span>
+              </div>
+              <div class="trust__item">
+                <span class="trust__k">納品</span><span class="trust__v">静的サイト / GitHub Pages</span>
+              </div>
+              <div class="trust__item">
+                <span class="trust__k">品質</span><span class="trust__v">a11y / Perf / SEO</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="mediaCard">
+              <img
+                src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1600&q=70"
+                alt="落ち着いたスタジオの作業風景（参考写真）"
+                loading="eager"
+                width="1600"
+                height="1067"
+              />
+              <div class="mediaCard__overlay" aria-hidden="true"></div>
+              <div class="mediaCard__badge" aria-hidden="true">
+                <div class="badge">
+                  <div class="badge__k">Design System</div>
+                  <div class="badge__v">Spacing / Type / Tokens</div>
+                </div>
+                <div class="badge badge--sub">
+                  <div class="badge__k">Delivery</div>
+                  <div class="badge__v">Static Build</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">サービス</h2>
+            <p class="section__desc">
+              見た目を整えるだけでなく、構造・導線・運用を含めて「成果が出る形」に落とし込みます。
+            </p>
+          </div>
+
+          <div class="cards">
+            <article class="sCard">
+              <div class="sCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path
+                    fill="currentColor"
+                    d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm0 2v14h14V5H5Zm2 3h10v2H7V8Zm0 4h7v2H7v-2Z"
+                  />
+                </svg>
+              </div>
+              <h3 class="sCard__title">ブランド設計</h3>
+              <p class="sCard__desc">
+                誰に、何を、どう記憶させるか。言葉・視覚・体験の整合性から、ブランドの“芯”を作ります。
+              </p>
+              <ul class="sCard__list">
+                <li>トーン&マナー定義</li>
+                <li>コピーの方向性</li>
+                <li>簡易ガイドライン</li>
+              </ul>
+            </article>
+
+            <article class="sCard">
+              <div class="sCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path
+                    fill="currentColor"
+                    d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm2 0v12h12V6H6Zm2 3h8v2H8V9Zm0 4h5v2H8v-2Z"
+                  />
+                </svg>
+              </div>
+              <h3 class="sCard__title">Web / LP 制作</h3>
+              <p class="sCard__desc">
+                余白とタイポの質感で“信頼”を作り、情報の並べ替えで“伝わる”を最短距離にします。
+              </p>
+              <ul class="sCard__list">
+                <li>情報設計 / ワイヤー</li>
+                <li>UIデザイン / 実装</li>
+                <li>GitHub Pages 納品</li>
+              </ul>
+            </article>
+
+            <article class="sCard">
+              <div class="sCard__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                  <path
+                    fill="currentColor"
+                    d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm0 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16Zm-1 3h2v6h-2V7Zm0 8h2v2h-2v-2Z"
+                  />
+                </svg>
+              </div>
+              <h3 class="sCard__title">改善・リニューアル</h3>
+              <p class="sCard__desc">
+                既存資産を活かしながら、読みやすさ・導線・表示速度・アクセシビリティを改善します。
+              </p>
+              <ul class="sCard__list">
+                <li>UI監査 / 改善案</li>
+                <li>パフォーマンス最適化</li>
+                <li>運用フロー整備</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="work">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">実績（架空）</h2>
+            <p class="section__desc">
+              ここに掲載している事例はすべて架空です。レイアウトとトーンの参考としてご覧ください。
+            </p>
+          </div>
+
+          <div class="workGrid">
+            <article class="work">
+              <div class="work__media">
+                <img
+                  src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1400&q=70"
+                  alt="アプリ/ブランドのビジュアル（参考写真）"
+                  loading="lazy"
+                  width="1400"
+                  height="933"
+                />
+              </div>
+              <div class="work__body">
+                <div class="work__tags">
+                  <span class="chip">Brand</span><span class="chip chip--muted">Guideline</span>
+                </div>
+                <h3 class="work__title">Mizu Skincare</h3>
+                <p class="work__desc">
+                  既存の強みを“言語化→見える化”。写真トーンと余白設計を揃え、上質感を最小要素で再構成。
+                </p>
+                <dl class="work__dl">
+                  <div><dt>担当</dt><dd>ブランド設計 / UI</dd></div>
+                  <div><dt>期間</dt><dd>3 weeks</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="work">
+              <div class="work__media">
+                <img
+                  src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=70"
+                  alt="チームの打ち合わせ風景（参考写真）"
+                  loading="lazy"
+                  width="1400"
+                  height="933"
+                />
+              </div>
+              <div class="work__body">
+                <div class="work__tags">
+                  <span class="chip">Web</span><span class="chip chip--muted">Landing</span>
+                </div>
+                <h3 class="work__title">Koma Analytics</h3>
+                <p class="work__desc">
+                  複雑な価値を「読みやすい順番」に並べ替え。見出し設計と図解で、理解を一段ショートカット。
+                </p>
+                <dl class="work__dl">
+                  <div><dt>担当</dt><dd>情報設計 / 実装</dd></div>
+                  <div><dt>期間</dt><dd>4 weeks</dd></div>
+                </dl>
+              </div>
+            </article>
+
+            <article class="work work--wide">
+              <div class="work__media">
+                <img
+                  src="https://images.unsplash.com/photo-1483058712412-4245e9b90334?auto=format&fit=crop&w=1600&q=70"
+                  alt="ノートPCとメモ（参考写真）"
+                  loading="lazy"
+                  width="1600"
+                  height="1067"
+                />
+              </div>
+              <div class="work__body">
+                <div class="work__tags">
+                  <span class="chip">Rebuild</span><span class="chip chip--muted">Performance</span>
+                </div>
+                <h3 class="work__title">Haru Works</h3>
+                <p class="work__desc">
+                  見た目の刷新より先に、読み込み体験を改善。画像最適化とセクション再編で“軽さ”を質として届ける。
+                </p>
+                <dl class="work__dl">
+                  <div><dt>担当</dt><dd>監査 / 改善 / 実装</dd></div>
+                  <div><dt>期間</dt><dd>2 weeks</dd></div>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="process">
+        <div class="container">
+          <div class="split">
+            <div>
+              <h2 class="section__title">進め方</h2>
+              <p class="section__desc">
+                感覚ではなく、言語と構造で前に進めます。判断基準を共有するので、途中でブレません。
+              </p>
+              <div class="quote">
+                <p class="quote__text">
+                  「デザインは“装飾”ではなく、情報の優先度を伝えるための編集。」
+                </p>
+                <p class="quote__by">— Atelier Nova（架空）</p>
+              </div>
+            </div>
+            <ol class="steps">
+              <li class="step">
+                <span class="step__n">01</span>
+                <div>
+                  <h3 class="step__t">ヒアリング</h3>
+                  <p class="step__d">目的、ターゲット、競合、運用制約を整理。</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__n">02</span>
+                <div>
+                  <h3 class="step__t">情報設計</h3>
+                  <p class="step__d">見出し階層と導線を決め、ワイヤーを作成。</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__n">03</span>
+                <div>
+                  <h3 class="step__t">デザイン</h3>
+                  <p class="step__d">余白・タイポ・写真のトーンを統一し、質感を作る。</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__n">04</span>
+                <div>
+                  <h3 class="step__t">実装・最適化</h3>
+                  <p class="step__d">静的ビルド、画像最適化、a11y/SEO を整備。</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="pricing">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">料金（架空）</h2>
+            <p class="section__desc">
+              ここにある金額は架空です。実案件では要件に合わせて見積もりします。
+            </p>
+          </div>
+
+          <div class="priceGrid">
+            <article class="price">
+              <div class="price__top">
+                <h3 class="price__name">Essentials</h3>
+                <p class="price__note">小さく早く整える</p>
+              </div>
+              <p class="price__value"><span>¥</span>380,000</p>
+              <ul class="price__list">
+                <li>LP 1ページ</li>
+                <li>UIデザイン + 実装</li>
+                <li>基本SEO / a11y</li>
+              </ul>
+              <a class="btn btn--ghost btn--wide" href="#contact">相談する</a>
+            </article>
+
+            <article class="price price--featured" aria-label="おすすめプラン">
+              <div class="price__top">
+                <h3 class="price__name">Signature</h3>
+                <p class="price__note">ブランドから整える</p>
+              </div>
+              <p class="price__value"><span>¥</span>780,000</p>
+              <ul class="price__list">
+                <li>ブランド設計（簡易）</li>
+                <li>LP or 小規模サイト</li>
+                <li>写真トーン調整</li>
+                <li>運用しやすい構造</li>
+              </ul>
+              <a class="btn btn--primary btn--wide" href="#contact">無料で相談</a>
+            </article>
+
+            <article class="price">
+              <div class="price__top">
+                <h3 class="price__name">Rebuild</h3>
+                <p class="price__note">改善で成果を上げる</p>
+              </div>
+              <p class="price__value"><span>¥</span>520,000</p>
+              <ul class="price__list">
+                <li>UI監査 + 改善</li>
+                <li>パフォーマンス最適化</li>
+                <li>アクセシビリティ対応</li>
+              </ul>
+              <a class="btn btn--ghost btn--wide" href="#contact">相談する</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact">
+            <div class="contact__copy">
+              <h2 class="section__title">相談する</h2>
+              <p class="section__desc">
+                このフォームはデモです（送信は行いません）。入力体験やUIの参考として用意しています。
+              </p>
+              <div class="contact__meta">
+                <div class="mini">
+                  <div class="mini__k">対応</div>
+                  <div class="mini__v">平日 10:00–18:00</div>
+                </div>
+                <div class="mini">
+                  <div class="mini__k">目安</div>
+                  <div class="mini__v">初回返信 24h以内</div>
+                </div>
+              </div>
+              <a class="back" href="../../">
+                <span aria-hidden="true">←</span>
+                ポータルへ戻る
+              </a>
+            </div>
+
+            <form class="form" id="form" novalidate>
+              <div class="field">
+                <label class="label" for="name">お名前</label>
+                <input class="input" id="name" name="name" autocomplete="name" required />
+                <p class="help" id="e-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="label" for="email">メール</label>
+                <input
+                  class="input"
+                  id="email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  required
+                />
+                <p class="help" id="e-email" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="label" for="type">相談内容</label>
+                <select class="input" id="type" name="type" required>
+                  <option value="">選択してください</option>
+                  <option>LP制作</option>
+                  <option>ブランド設計</option>
+                  <option>改善・リニューアル</option>
+                  <option>その他</option>
+                </select>
+                <p class="help" id="e-type" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label class="label" for="msg">メッセージ</label>
+                <textarea class="input input--area" id="msg" name="msg" rows="6" required></textarea>
+                <p class="help" id="e-msg" aria-live="polite"></p>
+              </div>
+              <button class="btn btn--primary btn--wide" type="submit">内容を確認（デモ）</button>
+              <p class="fineprint">
+                送信ボタンはデモです。GitHub Pages ではサーバ処理がないため、フォーム送信は実装していません。
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 64 64" width="18" height="18" focusable="false">
+                <path
+                  d="M32 6c10.9 0 20 7.9 21.7 18.3-4-4.3-10.8-7.1-18.5-6.2-8.7 1-15.6 7.2-17.2 15.4-1.7 8.6 2.9 16.6 10.4 20.1C16.2 51.1 7 41.2 7 29.2 7 16.5 18 6 32 6Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <span>
+              <div class="footer__name">Atelier Nova</div>
+              <div class="footer__sub">Brand & Web Studio（架空）</div>
+            </span>
+          </div>
+          <p class="footer__note">このサイトはデモ制作物です。実在の団体/サービスとは関係ありません。</p>
+        </div>
+
+        <div class="footer__right">
+          <a class="footer__link" href="assets/CREDITS.md">CREDITS</a>
+          <a class="footer__link" href="#main">TOP</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>
+
